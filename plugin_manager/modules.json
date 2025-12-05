@@ -1,0 +1,42 @@
+[
+    {
+        "display_name": "distroav",
+        "enabled": true,
+        "encoders": [],
+        "id": "",
+        "module_name": "distroav",
+        "outputs": [
+            "ndi_output"
+        ],
+        "services": [],
+        "sources": [
+            "ndi_source",
+            "ndi_filter",
+            "ndi_audiofilter",
+            "premultiplied_alpha_filter"
+        ],
+        "version": ""
+    },
+    {
+        "display_name": "",
+        "enabled": true,
+        "encoders": [],
+        "id": "",
+        "module_name": "advanced-scene-switcher",
+        "outputs": [],
+        "services": [],
+        "sources": [],
+        "version": ""
+    },
+    {
+        "display_name": "Stream Deck (for OBS Studio)",
+        "enabled": true,
+        "encoders": [],
+        "id": "",
+        "module_name": "StreamDeckPlugin",
+        "outputs": [],
+        "services": [],
+        "sources": [],
+        "version": ""
+    }
+]
